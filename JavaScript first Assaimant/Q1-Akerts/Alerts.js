@@ -1,0 +1,1 @@
+alert("Welcme to my website!")
